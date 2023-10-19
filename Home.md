@@ -1,4 +1,4 @@
-![](https://github.com/christophev-git/BANTOMAJIC/blob/master/Demo.jpg)
+![](https://github.com/christophev-git/BANTOMAJIC/blob/master/codeurbanmajic/Demo.jpg)
 
 Welcome to the BANTOMAJIC wiki!
 
