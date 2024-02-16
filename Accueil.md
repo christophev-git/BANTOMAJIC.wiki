@@ -1,15 +1,20 @@
 Welcome to the BANTOMAJIC wiki!
-
-
-
 ## Les données essentielles
 
-[Téléchargez les données BAN](https://adresse.data.gouv.fr/data/ban/adresses/latest/csv)
+
 
 [Téléchargez le fichier FANTOIR par département](https://adresse.data.gouv.fr/fantoir)
 
-## A Venir : 
-* Fichier National des types de voies et codes MAJIC associés et gestion traduction
- Source [Descriptif des données FANTOIR](https://www.data.gouv.fr/fr/datasets/fichier-fantoir-des-voies-et-lieux-dits/#/resources)
+Ce fichier est demandé à l'initialisation (Une fois seulement)
+
+[Téléchargez les données BAN](https://adresse.data.gouv.fr/data/ban/adresses/latest/csv)
+
+![](https://github.com/christophev-git/BANTOMAJIC/blob/master/codeurbanmajic/ban1.jpg)
+
+# Utilisez le menu "département" et indiquez le département souhaité.
+
+Puis choisissez une commune.
+
 * Filtrer les données BAN et FANTOIR. 
+
 * Export FANTOIR par Commune
