@@ -1,6 +1,6 @@
 Welcome to the BANTOMAJIC wiki!
 
-![](https://github.com/christophev-git/BANTOMAJIC/blob/master/codeurbanmajic/Demo.jpg)
+
 
 ## Les données essentielles
 
